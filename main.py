@@ -95,11 +95,5 @@ def show_one_pokemon_by_id(id:int):
         return{"Pokemon no encontrado"}
 
 
-@app.get("/pokemonbattle/{id}/{id}")
-def pokemon_battle(id:int):
-    for pokemonid in new_pokemon:
-        if(pokemonid.id==id):
-            return pokemonid
-    else:
-        return{"Pokemon no encontrado"}
+
 
